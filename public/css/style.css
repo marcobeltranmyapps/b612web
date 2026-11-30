@@ -299,6 +299,10 @@ body {
   border-color: #fff;
 }
 
+.btn-static {
+  pointer-events: none;
+}
+
 .btn-sm {
   padding: 10px 20px;
   font-size: 0.9rem;
