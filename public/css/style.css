@@ -482,6 +482,264 @@ body {
   color: var(--text-muted);
 }
 
+/* ---------- Registro de participantes ---------- */
+
+.header-back {
+  color: var(--text-soft);
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: color 120ms ease-out;
+}
+
+.header-back:hover {
+  color: var(--b612-yellow);
+}
+
+.reg-wrap {
+  max-width: 720px;
+}
+
+.section-head h1 {
+  font-weight: 900;
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+
+.reg-card {
+  background: var(--bg-mid);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 28px;
+  margin-bottom: 20px;
+}
+
+.reg-card h2 {
+  font-size: 1.3rem;
+  letter-spacing: -0.01em;
+  margin: 0 0 20px;
+}
+
+.reg-step {
+  display: block;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--b612-yellow);
+  margin-bottom: 8px;
+}
+
+.reg-rules {
+  list-style: none;
+  counter-reset: norma;
+  padding: 0;
+  margin: 0 0 24px;
+  display: grid;
+  gap: 18px;
+}
+
+.reg-rules li {
+  counter-increment: norma;
+  display: grid;
+  grid-template-columns: 28px 1fr;
+  gap: 14px;
+  color: var(--text-soft);
+  font-size: 0.95rem;
+}
+
+.reg-rules li::before {
+  content: counter(norma);
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--b612-yellow);
+  color: #000;
+  font-size: 0.8rem;
+  font-weight: 800;
+}
+
+.reg-rules strong {
+  display: block;
+  color: var(--text);
+  margin-bottom: 2px;
+}
+
+.reg-check {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  padding: 16px;
+  margin-bottom: 20px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  color: var(--text-soft);
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.reg-check input {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  margin-top: 2px;
+  accent-color: var(--b612-yellow);
+}
+
+#reg-form fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0 0 28px;
+  min-width: 0;
+}
+
+#reg-form legend {
+  padding: 0;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--text-muted);
+}
+
+.field {
+  margin-bottom: 18px;
+}
+
+.field label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.field input {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 12px;
+  background: var(--bg-abyss);
+  color: #fff;
+  font: inherit;
+  color-scheme: dark;
+  transition: border-color 150ms var(--ease-out-strong), box-shadow 150ms var(--ease-out-strong);
+}
+
+.field input:focus {
+  outline: none;
+  border-color: var(--b612-yellow);
+  box-shadow: 0 0 0 3px rgba(245, 197, 24, 0.2);
+}
+
+.field input:user-invalid {
+  border-color: #ff6b6b;
+}
+
+.field-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.field-hint {
+  margin: 6px 0 0;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.input-prefix {
+  position: relative;
+}
+
+.input-prefix span {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-muted);
+  pointer-events: none;
+}
+
+.input-prefix input {
+  padding-left: 32px;
+}
+
+.hp {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.reg-note {
+  margin: 0 0 20px;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.reg-error {
+  margin: 0 0 16px;
+  color: #ff8a8a;
+  font-size: 0.9rem;
+}
+
+button.btn {
+  border: 0;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+button.btn[disabled] {
+  opacity: 0.4;
+  cursor: not-allowed;
+  box-shadow: none;
+  transform: none;
+}
+
+.reg-ok {
+  text-align: center;
+  padding: 40px 28px;
+}
+
+.reg-ok:focus {
+  outline: none;
+}
+
+.reg-ok p {
+  color: var(--text-soft);
+  margin: 0 0 24px;
+}
+
+.reg-ok-icon {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 16px;
+  border-radius: 50%;
+  background: var(--b612-yellow);
+  color: #000;
+  font-size: 1.6rem;
+  font-weight: 900;
+}
+
+@media (max-width: 560px) {
+  .field-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .reg-card {
+    padding: 22px;
+  }
+}
+
 /* ---------- Responsive nav ---------- */
 
 @media (max-width: 720px) {

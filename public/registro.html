@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>Registro de participantes — B612</title>
+  <meta name="description" content="Registro de nuevos integrantes del elenco de B612.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="/" class="logo">B612</a>
+      <a href="/" class="header-back">Volver al inicio</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container reg-wrap">
+        <div class="section-head">
+          <span class="eyebrow">Elenco</span>
+          <h1>Registro de participantes</h1>
+          <p>Bienvenido al proceso de incorporación al elenco de B612. Antes de completar el registro, le solicitamos leer con atención las normas de participación y confirmar su aceptación.</p>
+        </div>
+
+        <noscript>
+          <p class="reg-error">Para completar el registro es necesario habilitar JavaScript en su navegador.</p>
+        </noscript>
+
+        <div class="reg-card" id="reg-normas">
+          <span class="reg-step">Paso 1 de 2</span>
+          <h2>Normas de participación</h2>
+
+          <ol class="reg-rules">
+            <li>
+              <div>
+                <strong>Puntualidad</strong>
+                Los participantes deberán llegar con anticipación a cada ensayo, función y actividad convocada, de modo que las sesiones den inicio a la hora establecida.
+              </div>
+            </li>
+            <li>
+              <div>
+                <strong>Responsabilidad</strong>
+                Cada participante es responsable de su conducta, de sus pertenencias y del cumplimiento de las tareas que la dirección y la producción le asignen. Se exige un trato respetuoso hacia compañeros, equipo y personal.
+              </div>
+            </li>
+            <li>
+              <div>
+                <strong>Compromiso de participación</strong>
+                La incorporación al elenco supone asistencia regular a los ensayos y el compromiso de acompañar el montaje hasta su conclusión. Toda inasistencia deberá comunicarse con la mayor anticipación posible.
+              </div>
+            </li>
+            <li>
+              <div>
+                <strong>Pago puntual de las cuotas</strong>
+                Las mensualidades deberán abonarse dentro de las fechas establecidas por la producción.
+              </div>
+            </li>
+            <li>
+              <div>
+                <strong>Vestuario</strong>
+                El costo de las mensualidades no incluye gastos de vestuario. Estos serán comunicados posteriormente, durante la preparación del montaje, en función de los roles asignados a cada participante, y deberán ser asumidos por el participante o gestionados en coordinación con la producción, según se acuerde.
+              </div>
+            </li>
+            <li>
+              <div>
+                <strong>Grupo de coordinación</strong>
+                El participante y su apoderado serán incluidos en el grupo de coordinación del proyecto, con el fin de estar al tanto de las decisiones que se vayan adoptando. Se espera que las comunicaciones sean atendidas oportunamente.
+              </div>
+            </li>
+            <li>
+              <div>
+                <strong>Uso de imagen</strong>
+                El participante autoriza el uso de las imágenes (fotografías y videos) que se realicen a lo largo de la producción, con el objetivo de promocionar la muestra del taller. En el caso de participantes menores de edad, esta autorización es otorgada por su apoderado. La aceptación de las presentes normas implica la conformidad con esta autorización.
+              </div>
+            </li>
+          </ol>
+
+          <label class="reg-check">
+            <input type="checkbox" id="acepto-normas">
+            <span>He leído y comprendo las normas de participación, incluida la autorización para el uso de imágenes, y me comprometo a cumplirlas. En el caso de participantes menores de edad, lo declaro en calidad de apoderado.</span>
+          </label>
+
+          <button type="button" class="btn" id="continuar" disabled>Continuar con el registro</button>
+        </div>
+
+        <form class="reg-card" id="reg-form" hidden>
+          <span class="reg-step">Paso 2 de 2</span>
+          <h2>Datos de registro</h2>
+
+          <fieldset>
+            <legend>Datos del participante</legend>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="nombres">Nombres</label>
+                <input type="text" id="nombres" name="nombres" autocomplete="given-name" required maxlength="80">
+              </div>
+              <div class="field">
+                <label for="apellidos">Apellidos</label>
+                <input type="text" id="apellidos" name="apellidos" autocomplete="family-name" required maxlength="80">
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="nacimiento">Fecha de nacimiento</label>
+              <input type="date" id="nacimiento" name="nacimiento" autocomplete="bday" required min="1940-01-01">
+            </div>
+
+            <div class="field">
+              <label for="instagram">Usuario de Instagram (opcional)</label>
+              <div class="input-prefix">
+                <span aria-hidden="true">@</span>
+                <input type="text" id="instagram" name="instagram" maxlength="31" pattern="@?[A-Za-z0-9._]{1,30}" autocapitalize="none" autocomplete="off" spellcheck="false" aria-describedby="instagram-ayuda">
+              </div>
+              <p class="field-hint" id="instagram-ayuda">Se utilizará para etiquetar al participante en las publicaciones. Debe corresponder a una cuenta con perfil de artista, en caso de contar con uno. Si no la tiene, puede dejar este campo en blanco: no es un requisito indispensable.</p>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Datos del apoderado</legend>
+
+            <div class="field">
+              <label for="apoderadoNombre">Nombre completo</label>
+              <input type="text" id="apoderadoNombre" name="apoderadoNombre" autocomplete="off" required maxlength="120">
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="parentesco">Parentesco</label>
+                <input type="text" id="parentesco" name="parentesco" list="parentescos" autocomplete="off" required maxlength="40">
+                <datalist id="parentescos">
+                  <option value="Madre"></option>
+                  <option value="Padre"></option>
+                  <option value="Tutor legal"></option>
+                  <option value="Abuelo(a)"></option>
+                  <option value="Hermano(a)"></option>
+                  <option value="Tío(a)"></option>
+                </datalist>
+              </div>
+              <div class="field">
+                <label for="apoderadoTelefono">Número de teléfono</label>
+                <input type="tel" id="apoderadoTelefono" name="apoderadoTelefono" inputmode="tel" autocomplete="off" required pattern="\+?[0-9][0-9 \-]{6,18}">
+                <p class="field-hint">Solo números. Puede incluir el código de país.</p>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Lista de talentos (opcional)</legend>
+            <label class="reg-check">
+              <input type="checkbox" id="talentos" name="talentos">
+              <span>Autorizo la publicación de mi perfil en la lista de talentos de B612 para futuros proyectos audiovisuales. En el caso de participantes menores de edad, esta opción debe ser marcada por el apoderado.</span>
+            </label>
+          </fieldset>
+
+          <div class="hp" aria-hidden="true">
+            <label for="empresa">No completar este campo</label>
+            <input type="text" id="empresa" name="empresa" tabindex="-1" autocomplete="off">
+          </div>
+
+          <p class="reg-note">Los datos consignados serán utilizados para la organización y coordinación del proyecto.</p>
+
+          <p class="reg-error" id="reg-error" role="alert" hidden></p>
+
+          <button type="submit" class="btn" id="enviar">Enviar registro</button>
+        </form>
+
+        <div class="reg-card reg-ok" id="reg-ok" hidden tabindex="-1">
+          <span class="reg-ok-icon" aria-hidden="true">✓</span>
+          <h2>Registro recibido</h2>
+          <p>Hemos recibido su registro correctamente. Gracias por su compromiso. La producción le comunicará los siguientes pasos y lo incorporará al grupo de coordinación del proyecto.</p>
+          <a href="/" class="btn btn-outline">Volver al inicio</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> B612</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/registro-config.js"></script>
+  <script src="js/registro.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
