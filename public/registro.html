@@ -120,15 +120,15 @@
           </fieldset>
 
           <fieldset>
-            <legend>Datos del apoderado</legend>
+            <legend id="apoderado-titulo">Datos del apoderado</legend>
 
-            <div class="field">
+            <div class="field" data-solo-menor>
               <label for="apoderadoNombre">Nombre completo</label>
               <input type="text" id="apoderadoNombre" name="apoderadoNombre" autocomplete="off" required maxlength="120">
             </div>
 
             <div class="field-row">
-              <div class="field">
+              <div class="field" data-solo-menor>
                 <label for="parentesco">Parentesco</label>
                 <input type="text" id="parentesco" name="parentesco" list="parentescos" autocomplete="off" required maxlength="40">
                 <datalist id="parentescos">

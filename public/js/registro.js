@@ -13,6 +13,25 @@
   const hoy = new Date(Date.now() - new Date().getTimezoneOffset() * 60000).toISOString().slice(0, 10);
   form.elements.nacimiento.max = hoy;
 
+  // A los mayores de edad no se les piden datos de apoderado: el teléfono pasa a ser el suyo.
+  const limiteMayoria = `${Number(hoy.slice(0, 4)) - 18}${hoy.slice(4)}`;
+  const esMayor = () => {
+    const fecha = form.elements.nacimiento.value;
+    // El mínimo descarta los años a medio escribir (p. ej. 0002), que parecerían de un adulto.
+    return fecha >= form.elements.nacimiento.min && fecha <= limiteMayoria;
+  };
+  const ajustarPorEdad = () => {
+    const mayor = esMayor();
+    document.getElementById('apoderado-titulo').textContent = mayor ? 'Datos de contacto' : 'Datos del apoderado';
+    for (const campo of form.querySelectorAll('[data-solo-menor]')) {
+      campo.hidden = mayor;
+      campo.querySelector('input').disabled = mayor;
+    }
+  };
+  form.elements.nacimiento.addEventListener('input', ajustarPorEdad);
+  form.elements.nacimiento.addEventListener('change', ajustarPorEdad);
+  ajustarPorEdad();
+
   acepto.addEventListener('change', () => {
     continuar.disabled = !acepto.checked;
   });
@@ -66,8 +85,9 @@
       nacimiento: `${dia}/${mes}/${anio}`,
       // Un valor explícito evita que Google rechace en silencio un campo vacío si la pregunta es obligatoria.
       instagram: usuarioInstagram ? '@' + usuarioInstagram : 'No indica',
-      apoderadoNombre: valor('apoderadoNombre'),
-      parentesco: valor('parentesco'),
+      // El formulario de Google exige estas respuestas, así que no pueden ir vacías.
+      apoderadoNombre: esMayor() ? 'No aplica (mayor de edad)' : valor('apoderadoNombre'),
+      parentesco: esMayor() ? 'No aplica (mayor de edad)' : valor('parentesco'),
       apoderadoTelefono: valor('apoderadoTelefono'),
       talentos: form.elements.talentos.checked ? 'Sí' : 'No'
     };
