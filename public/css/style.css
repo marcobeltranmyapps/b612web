@@ -682,6 +682,19 @@ body {
   color: var(--text-muted);
 }
 
+.reg-qr {
+  margin: 20px 0;
+  text-align: center;
+}
+
+.reg-qr img {
+  display: block;
+  width: min(260px, 100%);
+  height: auto;
+  margin: 0 auto 16px;
+  border-radius: 16px;
+}
+
 .reg-error {
   margin: 0 0 16px;
   color: #ff8a8a;
