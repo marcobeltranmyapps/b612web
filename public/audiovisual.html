@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Producción audiovisual — B612</title>
+  <meta name="description" content="Videoclips, cobertura de eventos, producción de espectáculos y proyectos audiovisuales a medida.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/sitio.css">
+  <link rel="icon" type="image/png" href="img/logo/favicon-b612.png">
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="/" class="logo"><img src="img/logo/logo-audiovisual.png" alt="B612 Audiovisual" width="599" height="249"></a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+        <span class="sr-only">Abrir menú</span>
+      </button>
+
+      <nav id="site-nav">
+        <a href="index.html#temporada">Montajes</a>
+        <a href="index.html#cartelera">Cartelera</a>
+        <!-- Elenco oculto hasta tener datos: <a href="elenco.html">Elenco</a> -->
+        <a href="audiovisual.html" aria-current="page">Audiovisual</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero hero--pagina">
+      <div class="container">
+        <span class="eyebrow">Audiovisual</span>
+        <h1>Tu proyecto, en escena y en pantalla</h1>
+        <p>Producción para proyectos individuales: artistas, familias, academias y empresas.</p>
+        <p class="botones" style="margin-top: 28px;"><a class="btn" href="#cotizar">Cotizar mi proyecto</a></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Servicios</span>
+          <h2>¿Qué producimos?</h2>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <span class="tag tag--yellow">🎵 Videoclips</span>
+            <h3>Videoclips</h3>
+            <p>Covers, coreografías y temas propios.</p>
+          </article>
+          <article class="card">
+            <span class="tag tag--pink">🎥 Eventos</span>
+            <h3>Cobertura de eventos</h3>
+            <p>Grabación y edición de funciones y eventos.</p>
+          </article>
+          <article class="card">
+            <span class="tag tag--teal">🎭 Espectáculos</span>
+            <h3>Producción de espectáculos</h3>
+            <p>Puesta en escena de shows.</p>
+          </article>
+          <article class="card">
+            <span class="tag tag--yellow">🎬 Y más</span>
+            <h3>Proyectos relacionados</h3>
+            <p>Cortometrajes, reels y making of.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Portafolio</span>
+          <h2>Lo que ya hicimos</h2>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <span class="tag tag--yellow">🕺 Coreografía</span>
+            <h3>Dancing Queen — ABBA</h3>
+            <p>Video coreografía de teatro musical con más de 290 mil vistas.</p>
+          </article>
+          <article class="card">
+            <span class="tag tag--pink">🎬 Cortometraje</span>
+            <h3>A ver si aprendes</h3>
+            <p>Cortometraje propio de producción B612.</p>
+          </article>
+          <article class="card">
+            <span class="tag tag--teal">🎬 Cortometraje</span>
+            <h3>Secuestrados</h3>
+            <p>Making of de la producción del cortometraje.</p>
+          </article>
+          <article class="card">
+            <span class="tag tag--yellow">🎥 Reel</span>
+            <h3>Panther Fight Academy</h3>
+            <p>Reel profesional de producción audiovisual para terceros.</p>
+          </article>
+          <article class="card">
+            <span class="tag tag--pink">🧒 Contenido infantil</span>
+            <h3>BimBamBum</h3>
+            <p>Proyecto propio de música y contenido infantil.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="cotizar">
+      <div class="container">
+        <div class="reg-wrap">
+          <div class="section-head">
+            <span class="eyebrow">Cotización</span>
+            <h2>Cuéntanos tu idea</h2>
+          </div>
+          <form class="reg-card" id="cotizar-form">
+            <div class="field">
+              <label for="c-nombre">Su nombre</label>
+              <input type="text" id="c-nombre" required maxlength="100" autocomplete="name">
+            </div>
+            <div class="field">
+              <label for="c-servicio">Servicio</label>
+              <select id="c-servicio">
+                <option>Videoclip</option>
+                <option>Cobertura de evento</option>
+                <option>Producción de espectáculo</option>
+                <option>Otro proyecto</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="c-fecha">Fecha tentativa (opcional)</label>
+              <input type="date" id="c-fecha">
+            </div>
+            <div class="field">
+              <label for="c-mensaje">Cuéntenos el proyecto</label>
+              <textarea id="c-mensaje" rows="4" required maxlength="800"></textarea>
+            </div>
+            <p class="reg-note">Se abrirá su aplicación de correo con el pedido listo. Envíelo para que llegue a B612.</p>
+            <button type="submit" class="btn">Preparar correo</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> B612</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/audiovisual.js"></script>
+</body>
+</html>

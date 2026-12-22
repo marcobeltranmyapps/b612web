@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto — B612</title>
+  <meta name="description" content="Escríbenos o visítanos en Av. San Luis 2631, San Borja.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/sitio.css">
+  <link rel="icon" type="image/png" href="img/logo/favicon-b612.png">
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="/" class="logo"><img src="img/logo/logo-talleres.png" alt="B612 Talleres" width="600" height="342"></a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+        <span class="sr-only">Abrir menú</span>
+      </button>
+
+      <nav id="site-nav">
+        <a href="index.html#temporada">Montajes</a>
+        <a href="index.html#cartelera">Cartelera</a>
+        <!-- Elenco oculto hasta tener datos: <a href="elenco.html">Elenco</a> -->
+        <a href="audiovisual.html">Audiovisual</a>
+        <a href="contacto.html" aria-current="page">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero hero--pagina">
+      <div class="container">
+        <span class="eyebrow">Contacto</span>
+        <h1>Hablemos</h1>
+        <p>Escríbenos sobre talleres montaje o proyectos audiovisuales.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contacto">
+        <div>
+          <h2 class="contacto-titulo">Correo</h2>
+          <p><a class="enlace" href="mailto:renato.beltran@b612.org.pe">renato.beltran@b612.org.pe</a></p>
+
+          <h2 class="contacto-titulo">Dirección</h2>
+          <address>Av. San Luis 2631, San Borja<br>Lima</address>
+          <p>
+            <a class="enlace" href="https://www.google.com/maps/search/?api=1&amp;query=Av.+San+Luis+2631%2C+San+Borja%2C+Lima" target="_blank" rel="noopener">Abrir en Google Maps</a>
+            ·
+            <a class="enlace" href="https://waze.com/ul?q=Av.%20San%20Luis%202631%2C%20San%20Borja%2C%20Lima&amp;navigate=yes" target="_blank" rel="noopener">Ir con Waze</a>
+          </p>
+        </div>
+
+        <iframe class="mapa" title="Mapa: Av. San Luis 2631, San Borja" src="https://www.google.com/maps?q=Av.+San+Luis+2631,+San+Borja,+Lima&amp;hl=es&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> B612</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

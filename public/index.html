@@ -3,14 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>B612 — Centro de Formación y Producción Artística</title>
-  <meta name="description" content="B612: formación en canto, danza e interpretación escénica, montajes de teatro musical y producción audiovisual.">
+  <title>B612 — Talleres montaje de teatro musical y producción audiovisual</title>
+  <meta name="description" content="B612: elige tu historia y súbete al escenario. Talleres montaje de teatro musical y producción audiovisual.">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/sitio.css">
+  <link rel="icon" type="image/png" href="img/logo/favicon-b612.png">
 </head>
 <body>
   <header class="site-header" id="site-header">
     <div class="container header-inner">
-      <a href="/" class="logo">B612</a>
+      <a href="/" class="logo"><img src="img/logo/logo-talleres.png" alt="B612 Talleres" width="600" height="342"></a>
 
       <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav">
         <span></span><span></span><span></span>
@@ -18,135 +20,256 @@
       </button>
 
       <nav id="site-nav">
-        <a href="#formacion">Talleres</a>
-        <a href="#montajes" hidden>Montajes</a>
-        <a href="#proyectos">Proyectos</a>
-        <a href="#contacto">Contacto</a>
+        <a href="#temporada">Montajes</a>
+        <a href="#cartelera">Cartelera</a>
+        <!-- Elenco oculto hasta tener datos: <a href="elenco.html">Elenco</a> -->
+        <a href="audiovisual.html">Audiovisual</a>
+        <a href="contacto.html">Contacto</a>
       </nav>
     </div>
   </header>
 
   <main>
-    <section class="hero">
+    <section class="hero hero--grande">
       <video class="hero-video" autoplay muted loop playsinline poster="video/hero-poster.jpg">
         <source src="video/hero.mp4" type="video/mp4">
       </video>
       <div class="hero-overlay"></div>
       <div class="container">
-        <span class="eyebrow">B612</span>
-        <h1>Formamos artistas.<br>Creamos <span class="highlight">producciones</span>.</h1>
-        <p>Canto, danza, interpretación escénica, teatro musical y producción audiovisual.</p>
-        <a href="#formacion" class="btn">Ver talleres</a>
-        <p class="helper">Talleres, montajes y proyectos audiovisuales en un solo lugar.</p>
-      </div>
-    </section>
-
-    <section id="formacion" class="section">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">Formación</span>
-          <h2>Talleres</h2>
-          <p>Tu punto de partida para dar tus primeros pasos como artista.</p>
-        </div>
-        <div class="cards">
-          <article class="card card--media reveal" style="background-image: url('img/talleres/canto.jpeg'); background-position: center 15%;">
-            <p>Talleres de técnica vocal para todos los niveles.</p>
-            <span class="btn btn-outline btn-sm btn-static">🎤 Canto</span>
-          </article>
-          <article class="card card--media reveal" style="background-image: url('img/talleres/danza.jpeg');">
-            <p>Formación en danza aplicada al teatro musical.</p>
-            <span class="btn btn-outline btn-sm btn-static">💃 Danza</span>
-          </article>
-          <article class="card card--media reveal" style="background-image: url('img/talleres/interpretacion.jpeg');">
-            <p>Talleres de actuación para escena y cámara.</p>
-            <span class="btn btn-outline btn-sm btn-static">🎭 Interpretación</span>
-          </article>
+        <span class="eyebrow">B612 · Talleres montaje</span>
+        <h1>Elige tu historia y súbete al <em>escenario</em>.</h1>
+        <p>Ensaya, crea tu personaje y vive la emoción del estreno: cada montaje termina con público, luces y aplausos.</p>
+        <div class="botones">
+          <a href="#temporada" class="btn">Ver próximos montajes</a>
+          <a href="#cartelera" class="btn btn-outline">Ver cartelera</a>
         </div>
       </div>
     </section>
 
-    <!-- Montajes oculto temporalmente: quitar "hidden" aquí y en el enlace del menú; el botón del hero apunta ahora a #formacion -->
-    <section id="montajes" class="section alt" hidden>
+    <section class="section alt">
       <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">Teatro musical</span>
-          <h2>Montajes</h2>
-          <p>Nuestras producciones propias, de la formación a las funciones.</p>
+        <div class="section-head">
+          <span class="eyebrow">Elige y entra directo</span>
+          <h2>¿Qué buscas hoy?</h2>
         </div>
-        <div class="cards">
-          <article class="card card--media card--frozen reveal">
-            <span class="tag tag--yellow">En cartelera</span>
-            <h3>Frozen, Una Aventura Congelada</h3>
-            <p>Estreno: 15 de noviembre.</p>
-            <a href="https://frozen.b612.org.pe" target="_blank" rel="noopener" class="btn btn-sm">Ver entradas</a>
-          </article>
-          <article class="card card--media card--aladdin reveal">
-            <span class="tag tag--pink">Próximamente</span>
+        <div class="puertas puertas--tres">
+          <a class="card puerta" href="#temporada">
+            <small>01 · MONTAJES</small>
+            <h3>Quiero participar en un musical</h3>
+            <p>Inscripciones y castings de la temporada.</p>
+            <span class="flecha" aria-hidden="true">→</span>
+          </a>
+          <a class="card puerta" href="#cartelera">
+            <small>02 · CARTELERA</small>
+            <h3>Quiero ver una función</h3>
+            <p>Lo que está por subir al escenario.</p>
+            <span class="flecha" aria-hidden="true">→</span>
+          </a>
+          <!-- Elenco oculto hasta tener datos
+          <a class="card puerta" href="elenco.html">
+            <small>03 · ELENCO</small>
+            <h3>Busco talento para mi proyecto</h3>
+            <p>Conoce a nuestro elenco.</p>
+            <span class="flecha" aria-hidden="true">→</span>
+          </a>
+          -->
+          <a class="card puerta" href="audiovisual.html">
+            <small>03 · AUDIOVISUAL</small>
+            <h3>Quiero producir un video o un show</h3>
+            <p>Videoclips, eventos y espectáculos.</p>
+            <span class="flecha" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="temporada" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Temporada 2027</span>
+          <h2>Tu próxima historia</h2>
+          <p>Cada montaje es un taller completo: ensayos, personaje y función.</p>
+        </div>
+        <div class="afiches">
+          <article class="afiche afiche--aladdin">
+            <span class="estado">En curso</span>
             <h3>Aladdin y la lámpara maravillosa</h3>
-            <p>Fecha de estreno por confirmar.</p>
-            <a href="https://www.instagram.com/b612.audiovisual" target="_blank" rel="noopener" class="btn btn-outline btn-sm" hidden>Más información</a>
+            <p>Función: sábado 20 de febrero de 2027.</p>
+            <div class="botones"><button type="button" class="btn btn-outline btn-sm" data-ver-detalle>Ver detalle</button></div>
+            <template>
+              <dl class="datos">
+                <dt>Estado</dt><dd>En curso</dd>
+                <dt>Función</dt><dd>Sábado 20 de febrero de 2027, 4:00 p. m. y 7:00 p. m.</dd>
+                <dt>Lugar</dt><dd>Teatro Antonio Banderas (Centro Español), Av. Salaverry 1910, Jesús María</dd>
+              </dl>
+              <p><a class="btn" href="https://aladdin.b612.org.pe">Comprar entradas</a></p>
+            </template>
+          </article>
+          <article class="afiche afiche--encantada">
+            <span class="estado estado--casting">Castings abiertos</span>
+            <h3>Encantada – La Serie</h3>
+            <p>Postula para formar parte del elenco.</p>
+            <div class="botones"><button type="button" class="btn btn-outline btn-sm" data-ver-detalle>Ver detalle</button></div>
+            <template>
+              <dl class="datos">
+                <dt>Estado</dt><dd>Castings abiertos</dd>
+                <dt>Fecha del casting</dt><dd>Por confirmar</dd>
+                <dt>Edades</dt><dd>Por confirmar</dd>
+              </dl>
+              <p><a class="btn" href="mailto:renato.beltran@b612.org.pe?subject=Casting%20Encantada%20-%20La%20Serie">Postular</a></p>
+            </template>
+          </article>
+          <article class="afiche afiche--moana">
+            <span class="estado estado--abierto">Inicia 7 de enero</span>
+            <h3>Moana</h3>
+            <p>Inscripciones abiertas.</p>
+            <div class="botones"><button type="button" class="btn btn-outline btn-sm" data-ver-detalle>Ver detalle</button></div>
+            <template>
+              <dl class="datos">
+                <dt>Inicio</dt><dd>7 de enero de 2027</dd>
+                <dt>Incluye</dt><dd>Talleres de canto, danza e interpretación, ensayos y función.</dd>
+                <dt>Edades</dt><dd>Por confirmar</dd>
+                <dt>Horario y sede</dt><dd>Por confirmar</dd>
+                <dt>Cuota</dt><dd>Por confirmar. No incluye vestuario.</dd>
+                <dt>Estreno</dt><dd>Por confirmar</dd>
+              </dl>
+              <p class="aviso"><strong>Reserva de vacante:</strong> puede reservar su vacante adelantando <strong>S/ 50</strong> de su primera cuota por medio de <strong>Yape</strong>. El saldo se cancela al asistir a los ensayos.</p>
+              <p><a class="btn" href="registro.html">Inscribirme</a></p>
+            </template>
+          </article>
+          <article class="afiche afiche--normal">
+            <span class="estado estado--abierto">Inicia 9 de enero</span>
+            <span class="estado">Solo mayores de 18</span>
+            <h3>Next to Normal</h3>
+            <p>Para jóvenes adultos.</p>
+            <div class="botones"><button type="button" class="btn btn-outline btn-sm" data-ver-detalle>Ver detalle</button></div>
+            <template>
+              <dl class="datos">
+                <dt>Inicio</dt><dd>9 de enero de 2027</dd>
+                <dt>Incluye</dt><dd>Talleres de canto, danza e interpretación, ensayos y función.</dd>
+                <dt>Edades</dt><dd>Solo mayores de 18</dd>
+                <dt>Horario y sede</dt><dd>Por confirmar</dd>
+                <dt>Cuota</dt><dd>Por confirmar. No incluye vestuario.</dd>
+                <dt>Estreno</dt><dd>Por confirmar</dd>
+              </dl>
+              <p class="aviso"><strong>Reserva de vacante:</strong> puede reservar su vacante adelantando <strong>S/ 50</strong> de su primera cuota por medio de <strong>Yape</strong>. El saldo se cancela al asistir a los ensayos.</p>
+              <p><a class="btn" href="registro.html">Inscribirme</a></p>
+            </template>
+          </article>
+          <article class="afiche afiche--bella">
+            <span class="estado">Marzo</span>
+            <h3>La Bella y la Bestia</h3>
+            <p>Próximo montaje.</p>
+            <div class="botones"><button type="button" class="btn btn-outline btn-sm" data-ver-detalle>Ver detalle</button></div>
+            <template>
+              <dl class="datos">
+                <dt>Inicio</dt><dd>Marzo de 2027</dd>
+                <dt>Incluye</dt><dd>Talleres de canto, danza e interpretación, ensayos y función.</dd>
+                <dt>Edades</dt><dd>Por confirmar</dd>
+                <dt>Horario y sede</dt><dd>Por confirmar</dd>
+                <dt>Cuota</dt><dd>Por confirmar. No incluye vestuario.</dd>
+              </dl>
+              <p><a class="btn" href="mailto:renato.beltran@b612.org.pe?subject=Av%C3%ADsenme%3A%20La%20Bella%20y%20la%20Bestia">Avísame</a></p>
+            </template>
+          </article>
+          <article class="afiche afiche--frozen">
+            <span class="estado">Abril</span>
+            <h3>Frozen: funciones extra</h3>
+            <p>Vuelve Una Aventura Congelada.</p>
+            <div class="botones"><button type="button" class="btn btn-outline btn-sm" data-ver-detalle>Ver detalle</button></div>
+            <template>
+              <dl class="datos">
+                <dt>Funciones extra</dt><dd>Abril de 2027</dd>
+                <dt>Fechas y entradas</dt><dd>Por confirmar</dd>
+              </dl>
+              <p><a class="btn" href="mailto:renato.beltran@b612.org.pe?subject=Av%C3%ADsenme%3A%20funciones%20extra%20de%20Frozen">Avísame</a></p>
+            </template>
           </article>
         </div>
       </div>
     </section>
 
-    <section id="proyectos" class="section">
+    <section id="cartelera" class="section alt">
       <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">Producción audiovisual</span>
-          <h2>Proyectos</h2>
-          <p>Producción audiovisual para artistas independientes: videoclips, covers, coreografías y contenido para terceros.</p>
+        <div class="section-head">
+          <span class="eyebrow">Cartelera</span>
+          <h2>Por subir a escena</h2>
         </div>
+        <div class="cartel">
+          <span class="estado estado--abierto">Entradas a la venta</span>
+          <h3>Aladdin y la lámpara maravillosa</h3>
+          <p>Sábado 20 de febrero de 2027 · 4:00 y 7:00 p. m.<br>Teatro Antonio Banderas, Jesús María.</p>
+          <a class="btn" href="https://aladdin.b612.org.pe">Comprar entradas</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Cómo funciona</span>
+          <h2>Del ensayo al aplauso</h2>
+        </div>
+        <ol class="pasos">
+          <li><strong>Casting o inscripción</strong> Eliges el musical y reservas tu vacante.</li>
+          <li><strong>Talleres</strong> Canto, danza e interpretación.</li>
+          <li><strong>Ensayos</strong> Cada uno trae lo aprendido y armamos el montaje.</li>
+          <li><strong>Función</strong> Subes al escenario con público.</li>
+        </ol>
         <div class="cards">
-          <article class="card reveal">
-            <span class="tag tag--yellow">🕺 Coreografía</span>
-            <h3>Dancing Queen — ABBA</h3>
-            <p>Video coreografía de teatro musical con más de 290 mil vistas.</p>
-            <a href="https://www.youtube.com/watch?v=PmGkhUNV51g" target="_blank" rel="noopener" class="btn btn-outline btn-sm" hidden>Ver video</a>
+          <article class="card card--media" style="background-image: url('img/talleres/canto.jpeg'); background-position: center 15%;">
+            <h3>Canto</h3>
           </article>
-          <article class="card reveal">
-            <span class="tag tag--pink">🎬 Cortometraje</span>
-            <h3>A ver si aprendes</h3>
-            <p>Cortometraje propio de producción B612.</p>
-            <a href="https://www.youtube.com/watch?v=NQO3S2MrfnA" target="_blank" rel="noopener" class="btn btn-outline btn-sm" hidden>Ver video</a>
+          <article class="card card--media" style="background-image: url('img/talleres/danza.jpeg');">
+            <h3>Danza</h3>
           </article>
-          <article class="card reveal">
-            <span class="tag tag--teal">🎬 Cortometraje</span>
-            <h3>Secuestrados</h3>
-            <p>Making of de la producción del cortometraje.</p>
-            <a href="https://www.youtube.com/watch?v=hM6CzRoiU7g" target="_blank" rel="noopener" class="btn btn-outline btn-sm" hidden>Ver video</a>
-          </article>
-          <article class="card reveal">
-            <span class="tag tag--yellow">🎥 Reel</span>
-            <h3>Panther Fight Academy</h3>
-            <p>Reel profesional de producción audiovisual para terceros.</p>
-            <a href="https://www.youtube.com/watch?v=zInQoxi-7F4" target="_blank" rel="noopener" class="btn btn-outline btn-sm" hidden>Ver video</a>
-          </article>
-          <article class="card reveal">
-            <span class="tag tag--pink">🧒 Contenido infantil</span>
-            <h3>BimBamBum Canal Oficial</h3>
-            <p>Proyecto propio de B612: música y contenido infantil con elenco de niños.</p>
-            <a href="https://www.youtube.com/@BimBamBumCanalOficial" target="_blank" rel="noopener" class="btn btn-outline btn-sm" hidden>Ver canal</a>
+          <article class="card card--media" style="background-image: url('img/talleres/interpretacion.jpeg');">
+            <h3>Interpretación</h3>
           </article>
         </div>
       </div>
     </section>
 
-    <section id="contacto" class="section alt">
+    <section class="section alt">
       <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">Contacto</span>
-          <h2>Hablemos</h2>
-          <p>Escríbenos para talleres, montajes o proyectos de producción audiovisual.</p>
+        <div class="section-head">
+          <span class="eyebrow">Ya presentados</span>
+          <h2>Historias que ya contamos</h2>
         </div>
-        <div class="cards reveal" style="justify-items: center; text-align: center;">
-          <a href="mailto:renato.beltran@b612.org.pe" class="btn">renato.beltran@b612.org.pe</a>
+        <div class="afiches">
+          <article class="afiche afiche--corto afiche--mamma"><h3>Mamma Mía, ¡mis quince!</h3></article>
+          <article class="afiche afiche--corto afiche--enredados"><h3>Una Aventura Enredada</h3></article>
+          <article class="afiche afiche--corto afiche--frozen">
+            <h3>Una Aventura Congelada</h3>
+            <div class="botones"><a class="btn btn-outline btn-sm" href="https://frozen.b612.org.pe">Ver fotos y video</a></div>
+          </article>
         </div>
-        <!-- Redes ocultas temporalmente: quitar "hidden" aquí, en .footer-social y en el enlace de redes del menú (si se agrega) para restaurarlas -->
-        <div class="cards reveal" style="justify-items: center; text-align: center;" hidden>
-          <a href="https://www.instagram.com/b612.audiovisual" target="_blank" rel="noopener" class="btn">Instagram</a>
-          <a href="https://www.youtube.com/@b612audiovisual" target="_blank" rel="noopener" class="btn btn-outline">YouTube</a>
-          <a href="https://linktr.ee/b612.audiovisual" target="_blank" rel="noopener" class="btn btn-outline">Más enlaces</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Para papás</span>
+          <h2>Preguntas frecuentes</h2>
+        </div>
+        <div class="preguntas">
+          <details>
+            <summary>¿Cómo se reserva una vacante?</summary>
+            <p>Puede reservar su vacante adelantando S/ 50 de su primera cuota por medio de Yape. El saldo se cancela al asistir a los ensayos.</p>
+          </details>
+          <details>
+            <summary>¿La mensualidad incluye el vestuario?</summary>
+            <p>No. El costo de vestuario se comunica durante la preparación del montaje, según el rol de cada participante.</p>
+          </details>
+          <details>
+            <summary>¿Cómo nos enteramos de los avances?</summary>
+            <p>El participante y, si es menor de edad, su apoderado se incorporan al grupo de coordinación del proyecto. Además, cuentan con una página del proyecto en el que participan, donde se enteran de los ensayos, los avances, el libreto y más.</p>
+          </details>
+          <details>
+            <summary>¿Qué se le pide a cada participante?</summary>
+            <p>Puntualidad, responsabilidad, asistencia regular a los ensayos y el compromiso de acompañar el montaje hasta su conclusión.</p>
+          </details>
         </div>
       </div>
     </section>
@@ -156,13 +279,8 @@
     <div class="container">
       <div class="footer-top">
         <div>
-          <a href="/" class="footer-logo">B612</a>
-          <p class="footer-tagline">Centro de formación y producción artística: canto, danza, interpretación escénica, teatro musical y producción audiovisual.</p>
-        </div>
-        <div class="footer-social" hidden>
-          <a href="https://www.instagram.com/b612.audiovisual" target="_blank" rel="noopener">Instagram</a>
-          <a href="https://www.youtube.com/@b612audiovisual" target="_blank" rel="noopener">YouTube</a>
-          <a href="https://linktr.ee/b612.audiovisual" target="_blank" rel="noopener">Más enlaces</a>
+          <a href="/" class="footer-logo"><img src="img/logo/logo-talleres.png" alt="B612 Talleres" width="600" height="342"></a>
+          <p class="footer-tagline">Talleres montaje de teatro musical y producción audiovisual.</p>
         </div>
       </div>
       <div class="footer-bottom">
@@ -171,6 +289,12 @@
     </div>
   </footer>
 
+  <dialog id="detalle" aria-labelledby="detalle-nombre">
+    <button type="button" class="cerrar" aria-label="Cerrar">×</button>
+    <div id="detalle-cuerpo"></div>
+  </dialog>
+
   <script src="js/main.js"></script>
+  <script src="js/montajes.js"></script>
 </body>
 </html>

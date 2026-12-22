@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>Conoce a nuestro elenco — B612</title>
+  <meta name="description" content="Conoce al elenco de B612. El contacto con sus integrantes se gestiona a través de B612.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/sitio.css">
+  <link rel="icon" type="image/png" href="img/logo/favicon-b612.png">
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="/" class="logo"><img src="img/logo/logo-talleres.png" alt="B612 Talleres" width="600" height="342"></a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+        <span class="sr-only">Abrir menú</span>
+      </button>
+
+      <nav id="site-nav">
+        <a href="index.html#temporada">Montajes</a>
+        <a href="index.html#cartelera">Cartelera</a>
+        <a href="elenco.html" aria-current="page">Elenco</a>
+        <a href="audiovisual.html">Audiovisual</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero hero--pagina">
+      <div class="container">
+        <span class="eyebrow">Elenco</span>
+        <h1>Conoce a nuestro elenco</h1>
+        <p>Mira su fotobook y su experiencia en nuestros musicales. El contacto siempre se gestiona a través de B612.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <p><span class="muestra">Perfiles de muestra</span> No corresponden a personas reales.</p>
+        <div class="filtros">
+          <div class="field">
+            <label for="f-grupo">Edad</label>
+            <select id="f-grupo"><option value="">Todas</option></select>
+          </div>
+          <div class="field">
+            <label for="f-disciplina">Disciplina</label>
+            <select id="f-disciplina"><option value="">Todas</option></select>
+          </div>
+          <div class="field">
+            <label for="f-musical">Musical</label>
+            <select id="f-musical"><option value="">Todos</option></select>
+          </div>
+        </div>
+
+        <div class="elenco" id="elenco"></div>
+        <p id="sin-resultados" hidden>No hay integrantes con esos filtros.</p>
+
+        <div class="barra-seleccion" id="barra" hidden>
+          <span id="barra-texto" aria-live="polite"></span>
+          <button type="button" class="btn btn-sm" id="pedir">Solicitar información</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="ficha" aria-labelledby="ficha-nombre"></dialog>
+
+  <dialog id="solicitud" aria-labelledby="solicitud-titulo">
+    <button type="button" class="cerrar" data-cerrar aria-label="Cerrar">×</button>
+    <h2 id="solicitud-titulo">Solicitar información</h2>
+    <p id="solicitud-quienes"></p>
+    <form id="solicitud-form">
+      <div class="field">
+        <label for="s-nombre">Su nombre</label>
+        <input type="text" id="s-nombre" required maxlength="100" autocomplete="name">
+      </div>
+      <div class="field">
+        <label for="s-proyecto">Empresa o proyecto</label>
+        <input type="text" id="s-proyecto" required maxlength="120">
+      </div>
+      <div class="field">
+        <label for="s-contacto">Su correo o teléfono</label>
+        <input type="text" id="s-contacto" required maxlength="120">
+      </div>
+      <div class="field">
+        <label for="s-mensaje">¿Para qué los necesita?</label>
+        <textarea id="s-mensaje" rows="3" required maxlength="600"></textarea>
+      </div>
+      <p class="reg-note">Se abrirá su aplicación de correo con la solicitud lista. Envíela para que llegue a B612.</p>
+      <button type="submit" class="btn">Preparar correo</button>
+    </form>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> B612</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/elenco.js"></script>
+</body>
+</html>

@@ -1,0 +1,267 @@
+/* Rediseño del sitio: portada, elenco y audiovisual. Se apoya en los tokens de style.css */
+
+.container { max-width: 1140px; }
+
+.section { padding: 96px 0; }
+.section-head { text-align: left; margin: 0 0 40px; }
+.section h2 { font-size: clamp(2rem, 5vw, 3.4rem); letter-spacing: -0.035em; line-height: 1.02; }
+.section-head p { max-width: 56ch; margin-bottom: 0; }
+
+.site-header nav a[aria-current="page"] { color: var(--b612-yellow); }
+
+/* ---------- Hero ---------- */
+
+.hero--grande {
+  text-align: left;
+  min-height: calc(100svh - var(--header-h));
+  display: flex;
+  align-items: flex-end;
+  padding: 80px 0 72px;
+}
+.hero--grande .hero-overlay {
+  background: linear-gradient(180deg, rgba(0,0,0,0.35) 0%, rgba(0,0,0,0.6) 55%, #000 100%);
+}
+.hero--grande .container { width: 100%; }
+.hero--grande h1 { font-size: clamp(2.8rem, 9vw, 6.6rem); line-height: 0.95; letter-spacing: -0.045em; max-width: 12ch; }
+.hero--grande h1 em { font-style: normal; color: var(--b612-yellow); }
+.hero--grande p { margin-left: 0; max-width: 52ch; }
+
+.hero--pagina {
+  text-align: left;
+  padding: 96px 0 56px;
+}
+.hero--pagina p { margin: 0; max-width: 56ch; }
+
+.botones { display: flex; flex-wrap: wrap; gap: 12px; }
+
+/* style.css quita el borde a los <button>; los de contorno lo necesitan */
+button.btn-outline { border: 1.5px solid rgba(255, 255, 255, 0.45); }
+button.btn-outline:hover { border-color: #fff; }
+
+/* ---------- Puertas "¿Qué buscas hoy?" ---------- */
+
+.puertas { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.puertas--tres { grid-template-columns: repeat(3, 1fr); }
+.puerta {
+  display: flex;
+  flex-direction: column;
+  min-height: 220px;
+  color: #fff;
+  text-decoration: none;
+}
+.puerta small { font-weight: 700; letter-spacing: 0.14em; color: var(--b612-yellow); }
+.puerta h3 { margin-top: auto; font-size: 1.35rem; line-height: 1.15; }
+.puerta p { margin: 0; }
+.puerta .flecha { margin-top: 14px; font-size: 1.4rem; }
+
+/* ---------- Afiches de montajes ---------- */
+
+.afiches { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.afiche {
+  --portada: none;
+  display: flex;
+  flex-direction: column;
+  min-height: 440px;
+  padding: 24px;
+  border-radius: 20px;
+  border: 1px solid var(--line);
+  background:
+    linear-gradient(180deg, rgba(0,0,0,0) 45%, rgba(0,0,0,0.82) 82%, rgba(0,0,0,0.92) 100%),
+    var(--portada) center top / cover,
+    var(--bg-mid);
+}
+.afiche h3 { margin: auto 0 8px; font-size: clamp(1.7rem, 3vw, 2.3rem); font-weight: 900; line-height: 1; letter-spacing: -0.035em; }
+.afiche p { margin: 0 0 16px; color: var(--text-soft); }
+.afiche .botones { margin: 0; }
+
+.afiche--aladdin { --portada: url('../img/portadas/aladdin.jpg'); }
+.afiche--encantada { --portada: url('../img/portadas/encantada.jpg'); }
+.afiche--moana { --portada: url('../img/portadas/moana.jpg'); }
+.afiche--normal { --portada: url('../img/portadas/normal.jpg'); }
+.afiche--bella { --portada: url('../img/portadas/bella.jpg'); }
+.afiche--frozen { --portada: url('../img/portadas/frozen.jpg'); }
+.afiche--enredados { --portada: url('../img/portadas/enredados.jpg'); }
+.afiche--mamma { --portada: url('../img/portadas/mamma.jpg'); }
+.afiche--corto { min-height: 360px; }
+
+.estado {
+  align-self: flex-start;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(0,0,0,0.55);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.estado--abierto { background: var(--b612-yellow); color: #000; }
+.estado--casting { background: var(--b612-pink); color: #fff; }
+.estado + .estado { margin-top: 8px; }
+
+.aviso {
+  margin: 28px 0 0;
+  padding: 20px 24px;
+  border: 1px solid rgba(245, 197, 24, 0.45);
+  border-radius: 16px;
+  background: rgba(245, 197, 24, 0.07);
+}
+
+/* ---------- Cartelera ---------- */
+
+.cartel {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-start;
+  min-height: 380px;
+  padding: clamp(24px, 5vw, 48px);
+  border-radius: 24px;
+  background:
+    linear-gradient(90deg, rgba(0,0,0,0.88) 0%, rgba(0,0,0,0.45) 55%, rgba(0,0,0,0.05) 100%),
+    url('../img/portadas/cartelera.jpg') center / cover;
+}
+.cartel h3 { margin: 14px 0 8px; font-size: clamp(2rem, 5vw, 3.6rem); font-weight: 900; line-height: 1; letter-spacing: -0.04em; max-width: 14ch; }
+.cartel p { margin: 0 0 20px; color: var(--text-soft); }
+
+/* ---------- Pasos y preguntas ---------- */
+
+.pasos { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin: 0 0 40px; padding: 0; list-style: none; counter-reset: paso; }
+.pasos li { counter-increment: paso; border-top: 2px solid var(--line); padding-top: 18px; color: var(--text-muted); }
+.pasos li::before { content: counter(paso); display: block; font-size: 3rem; font-weight: 900; line-height: 1; color: var(--b612-yellow); margin-bottom: 10px; }
+.pasos strong { display: block; color: #fff; }
+
+.preguntas { max-width: 760px; }
+.preguntas details { border-bottom: 1px solid var(--line); }
+.preguntas summary { cursor: pointer; padding: 18px 0; font-weight: 700; font-size: 1.05rem; }
+.preguntas details p { margin: 0 0 18px; color: var(--text-soft); }
+
+/* ---------- Formularios y diálogos ---------- */
+
+.field select,
+.field textarea {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 12px;
+  background: var(--bg-abyss);
+  color: #fff;
+  font: inherit;
+  color-scheme: dark;
+}
+.field select:focus,
+.field textarea:focus { outline: none; border-color: var(--b612-yellow); box-shadow: 0 0 0 3px rgba(245, 197, 24, 0.2); }
+
+dialog {
+  width: min(760px, calc(100vw - 24px));
+  max-height: calc(100svh - 32px);
+  padding: 28px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--bg-mid);
+  color: #fff;
+}
+dialog::backdrop { background: rgba(0,0,0,0.78); }
+dialog h2 { margin: 0 0 6px; font-weight: 900; letter-spacing: -0.03em; }
+dialog h3 { margin: 26px 0 10px; font-size: 0.8rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-muted); }
+.cerrar { float: right; width: 40px; height: 40px; border: 1px solid var(--line); border-radius: 50%; background: transparent; color: #fff; font-size: 1.3rem; cursor: pointer; }
+
+.datos { display: grid; grid-template-columns: minmax(110px, auto) 1fr; gap: 10px 20px; margin: 20px 0 0; }
+.datos dt { color: var(--text-muted); }
+.datos dd { margin: 0; }
+#detalle .botones { margin: 0 0 14px; }
+#detalle .estado + .estado { margin: 0; }
+#detalle .aviso { margin: 24px 0 8px; }
+
+/* ---------- Elenco ---------- */
+
+.muestra {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 8px;
+  border: 1px dashed var(--b612-teal);
+  color: var(--b612-teal);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.filtros { display: grid; grid-template-columns: repeat(3, minmax(0, 260px)); gap: 14px; margin-bottom: 28px; }
+.filtros .field { margin: 0; }
+
+.elenco { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 18px; }
+.ficha { border: 1px solid var(--line); border-radius: 18px; overflow: hidden; background: var(--bg-mid); }
+.ficha.esta-elegida { border-color: var(--b612-yellow); box-shadow: 0 0 0 1px var(--b612-yellow); }
+.retrato {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 4 / 5;
+  font-size: 5rem;
+  font-weight: 900;
+  color: rgba(255,255,255,0.55);
+  background: linear-gradient(160deg, var(--c1, #333), #0d0d0d);
+}
+.ficha-texto { padding: 16px; }
+.ficha-texto h3 { margin: 0; }
+.ficha-texto p { margin: 2px 0 10px; color: var(--text-muted); font-size: 0.9rem; }
+
+.estrellas { display: flex; gap: 3px; margin: 0 0 14px; padding: 0; list-style: none; font-size: 1.25rem; line-height: 1; color: rgba(255,255,255,0.28); }
+.estrellas .llena { color: var(--b612-yellow); }
+.lista-musicales { margin: 0; padding: 0; list-style: none; color: var(--text-muted); }
+.lista-musicales .llena { color: #fff; }
+
+.fotobook { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.fotobook div,
+.reel { display: grid; place-items: center; border: 1px dashed var(--line); border-radius: 12px; color: var(--text-muted); font-size: 0.85rem; text-align: center; }
+.fotobook div { aspect-ratio: 3 / 4; }
+.reel { aspect-ratio: 16 / 9; }
+
+blockquote { margin: 0 0 12px; padding: 4px 0 4px 16px; border-left: 3px solid var(--b612-pink); color: var(--text-soft); }
+blockquote cite { display: block; margin-top: 4px; font-size: 0.85rem; font-style: normal; color: var(--text-muted); }
+
+.barra-seleccion {
+  position: sticky;
+  bottom: 16px;
+  z-index: 40;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 28px;
+  padding: 14px 20px;
+  border: 1px solid var(--b612-yellow);
+  border-radius: 999px;
+  background: rgba(0,0,0,0.92);
+}
+
+/* ---------- Pantallas medianas y móviles ---------- */
+
+@media (max-width: 960px) {
+  .puertas, .pasos { grid-template-columns: repeat(2, 1fr); }
+  .afiches { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 620px) {
+  .section { padding: 64px 0; }
+  .puertas, .puertas--tres, .pasos, .afiches, .filtros { grid-template-columns: 1fr; }
+  .puerta { min-height: 170px; }
+  .afiche { min-height: 420px; }
+  .afiche--corto { min-height: 340px; }
+  .fotobook { grid-template-columns: repeat(2, 1fr); }
+  .barra-seleccion { border-radius: 20px; }
+}
+
+/* ---------- Contacto ---------- */
+
+.contacto { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: 40px; align-items: start; }
+.section .contacto-titulo { margin: 0 0 6px; font-size: 0.8rem; letter-spacing: 0.14em; line-height: 1.6; text-transform: uppercase; color: var(--text-muted); }
+.contacto p { margin: 0 0 28px; }
+.contacto address { margin: 0 0 10px; font-style: normal; }
+.enlace { color: var(--b612-yellow); text-underline-offset: 3px; overflow-wrap: anywhere; }
+.mapa { width: 100%; height: 420px; border: 1px solid var(--line); border-radius: 20px; background: var(--bg-mid); }
+
+@media (max-width: 720px) {
+  .contacto { grid-template-columns: 1fr; }
+  .mapa { height: 320px; }
+}

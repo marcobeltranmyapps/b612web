@@ -27,6 +27,10 @@ jobs:
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
+      # La sección Elenco se sigue elaborando: no se publica todavía
+      - name: Excluir secciones en preparación
+        run: rm -f public/elenco.html public/js/elenco.js
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:

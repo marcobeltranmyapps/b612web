@@ -127,6 +127,9 @@ body {
   text-decoration: none;
 }
 
+.logo img { display: block; width: auto; height: 46px; }
+.footer-logo img { display: block; width: auto; height: 84px; }
+
 .site-header nav {
   display: flex;
   align-items: center;
